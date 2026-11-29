@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import Map from './components/Map';
-import Search from './components/Search';
-import config from './config/config';
+import Map from "./Map";
+import Search from "./Search";
+import config from './config';
 import './App.css';
 
 function App() {
